@@ -1,6 +1,6 @@
 This is a first draft of the outline for my thesis:
 
-* **Introduction**: Market analysis, Potential etc.
+* **Introduction**: Market analysis, Potential of short-term rental for electric scooters etc.
 * **SE Basics**: How to get from idea to software architecture, procedure models, how to generally add functionality to legacy software etc.
 * **Modules of the App**: Which functionalities does the backend need, which services, why?
 * **Analysis of the existing application**: What parts are nice, which parts are not as good, why?
