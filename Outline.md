@@ -6,4 +6,4 @@ This is a first draft of the outline for my thesis:
 * Analysis of the existing application: What parts are nice, which parts are not as good, why?
 * How to augment the existing application: With which software architecture and infrastructure can one add the missing features without too much pain? (Microservices?!, why and how?)
 * Implementation: e.g. a missing feature service (if still enough time)
-* Finale: How to properly merge the two software products now? (Containerization?!) Additionally, a preview and summary how to generally add the missing features from now on for the futures. Create sort of a building plan on how to do it, what needs to be considered, risks etc. (ofc, I won't be able to finish it on my own). 
+* Finale: How to properly merge the two software products later? (Containerization?!) Additionally, a preview and summary how to generally add the missing features from now on for the future. Create sort of a building plan on how to do it, what needs to be considered, risks etc. (ofc, I won't be able to finish it on my own). 
